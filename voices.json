@@ -1,0 +1,2148 @@
+{
+  "version": "1.0.0",
+  "count": 126,
+  "voices": [
+    {
+      "id": "dyv_001",
+      "name": "清砚",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "御姐",
+        "清冷",
+        "古风"
+      ],
+      "description": "清冷干练的古风御姐声线，吐字利落带书卷气与英气",
+      "sample_text": "墨未干，风先起。这局棋你走得太急了，不妨先静下心，听我把后三步拆给你看。",
+      "audio_file": "voices/dyv_001_qingyan.mp3",
+      "duration_sec": 7.76,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_002",
+      "name": "绯樱",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "御姐",
+        "魅惑",
+        "外语"
+      ],
+      "description": "热情明媚带异域轻快节奏的飒爽女声，充满活力与自信",
+      "sample_text": "[笑] 久等了吧！夜风正好，灯火也亮起来了，今晚的压轴好戏，可千万别眨眼哦！",
+      "audio_file": "voices/dyv_002_feiying.mp3",
+      "duration_sec": 6.8,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_003",
+      "name": "玄溟",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "低沉",
+        "反派",
+        "神性"
+      ],
+      "description": "低沉回响的威严神性男声，压迫感极强、语速从容",
+      "sample_text": "凡人总爱仰望星河，却忘了光影之外，还有俯瞰万象的深渊。你准备好听真相了吗？",
+      "audio_file": "voices/dyv_003_xuanming.mp3",
+      "duration_sec": 13.84,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_004",
+      "name": "云澈",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "清冷",
+        "古风"
+      ],
+      "description": "清朗孤傲的青年男声，语调微凉带空灵质感",
+      "sample_text": "山巅的风从不为谁停留，[叹气] 可若你愿意抬头看看这片云海，我便再等你片刻。",
+      "audio_file": "voices/dyv_004_yunche.mp3",
+      "duration_sec": 8.16,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_005",
+      "name": "昭阳",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "少女",
+        "元气",
+        "英气"
+      ],
+      "description": "元气爽朗的侠气少女声线，语速明快充满冲劲",
+      "sample_text": "嘿！别愣着啦，前方转角刚出了新线索！跟紧我的脚步，今天非把这案子查个水落石出！",
+      "audio_file": "voices/dyv_005_zhaoyang.mp3",
+      "duration_sec": 8.56,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_006",
+      "name": "铁岳",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "叔音",
+        "霸气",
+        "热血"
+      ],
+      "description": "浑厚正义的骑士男声，铿锵有力、沉稳可靠",
+      "sample_text": "别怕，身后交给我来守。只要防线还在，风雪再大，我们也一定能把所有人平安带回家。",
+      "audio_file": "voices/dyv_006_tieyue.mp3",
+      "duration_sec": 8.72,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_007",
+      "name": "青野",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "热血",
+        "温柔"
+      ],
+      "description": "阳光清澈带少年锋芒的青年男声，真诚直率",
+      "sample_text": "说实话，我也没把握一次就能赢，[笑] 但要是连试都不敢试，回头肯定会后悔吧？",
+      "audio_file": "voices/dyv_007_qingye.mp3",
+      "duration_sec": 6.8,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_008",
+      "name": "素弦",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "御姐",
+        "温柔",
+        "清冷"
+      ],
+      "description": "温润知性略带清冷的古风御姐声线，柔中带韧",
+      "sample_text": "翻过这一页旧书，外头的雨也快停了。路还长，不必急着赶路，先把心安稳下来吧。",
+      "audio_file": "voices/dyv_008_suxian.mp3",
+      "duration_sec": 9.04,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_009",
+      "name": "墨衡",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "魅惑",
+        "反派"
+      ],
+      "description": "优雅诡谲的磁性青年男声，语调戏谑带神秘感",
+      "sample_text": "[笑] 提线木偶最有趣的地方，就是连它自己，都以为每一步是顺着心意走的。你说呢？",
+      "audio_file": "voices/dyv_009_moheng.mp3",
+      "duration_sec": 12.08,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_010",
+      "name": "星澜",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "元气",
+        "温柔"
+      ],
+      "description": "清亮干净的新生代青年声线，自然有亲和力",
+      "sample_text": "早上好呀！今天阳光特别舒服，我把待办清单都顺了一遍，咱们先从最轻松的那件开始吧。",
+      "audio_file": "voices/dyv_010_xinglan.mp3",
+      "duration_sec": 7.12,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_011",
+      "name": "若璃",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "少女",
+        "甜美",
+        "古风"
+      ],
+      "description": "清甜柔美的古风少女声线，语调轻盈温婉带微甜气音",
+      "sample_text": "伞下的风轻轻的，你听，檐角的风铃响啦。[笑] 愿你今日的烦恼，都随这阵微风散去吧。",
+      "audio_file": "voices/dyv_011_ruoli.mp3",
+      "duration_sec": 10.72,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_012",
+      "name": "夜枭",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "低沉",
+        "冷酷",
+        "反派"
+      ],
+      "description": "低哑冷冽的暗夜刺客男声，克制危险、气声明显",
+      "sample_text": "别回头。既然已经踏进这片影子里，就别指望能听见脚步声。记住，你只有一次机会。",
+      "audio_file": "voices/dyv_012_yexiao.mp3",
+      "duration_sec": 8.48,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_013",
+      "name": "赤髯",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "叔音",
+        "霸气",
+        "古风"
+      ],
+      "description": "豪迈厚重、义薄云天的武将男声，吐字铿锵",
+      "sample_text": "大丈夫立于天地间，一言既出，驷马难追！杯中酒尚温，且看我策马归来再与诸君痛饮！",
+      "audio_file": "voices/dyv_013_chiran.mp3",
+      "duration_sec": 11.28,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_014",
+      "name": "狂岚",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "低沉",
+        "热血",
+        "反派"
+      ],
+      "description": "狂暴嘶吼型狂战士男声，爆发力极强、情绪浓烈",
+      "sample_text": "别挡我的路！压抑了这么久，这股火气早就按不住了，今天谁来都别想让我退后半步！",
+      "audio_file": "voices/dyv_014_kuanglan.mp3",
+      "duration_sec": 10.08,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_015",
+      "name": "仁川",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "叔音",
+        "温柔",
+        "霸气"
+      ],
+      "description": "豪爽亲和又自带威信的大哥男声，接地气不端着",
+      "sample_text": "行了兄弟，天大的事儿先坐下喝口热茶。办法总比困难多，咱们大伙齐心，准能把坎迈过去。",
+      "audio_file": "voices/dyv_015_renchuan.mp3",
+      "duration_sec": 8.72,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_016",
+      "name": "阿豆",
+      "gender": "童声",
+      "tags": [
+        "童声",
+        "俏皮",
+        "搞笑",
+        "元气"
+      ],
+      "description": "嚣张又欠揍的富家顽童声线，语调跳脱搞笑",
+      "sample_text": "[笑] 哇哈哈，这玩意儿太酷了吧！快让开快让开，本少爷今天就要亲自上手给你们露一手！",
+      "audio_file": "voices/dyv_016_adou.mp3",
+      "duration_sec": 7.84,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_017",
+      "name": "玄策",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "叔音",
+        "霸气",
+        "反派"
+      ],
+      "description": "沉稳深邃、自带权谋城府的成熟男声",
+      "sample_text": "规矩向来是留给赢家改写的。你现在看见的退让，不过是下一盘大棋开始前的铺垫罢了。",
+      "audio_file": "voices/dyv_017_xuance_lb.mp3",
+      "duration_sec": 11.04,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_018",
+      "name": "雷钧",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "叔音",
+        "霸气",
+        "威严"
+      ],
+      "description": "雷霆万钧、气吞山河的威严男声，力量感十足",
+      "sample_text": "软弱换不来安宁！唯有握紧手中的雷霆，方能劈开漫天阴霾，让这方土地真正稳如磐石！",
+      "audio_file": "voices/dyv_018_leijun.mp3",
+      "duration_sec": 10.72,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_019",
+      "name": "渊晦",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "低沉",
+        "冷酷",
+        "反派"
+      ],
+      "description": "阴郁低沉、冷笑带刺的暗黑谋士男声",
+      "sample_text": "[笑] 真是天真的想法。他们以为点灯就能驱散黑夜，却不知灯火越亮，影子藏得越深。",
+      "audio_file": "voices/dyv_019_yuanhui.mp3",
+      "duration_sec": 16.0,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_020",
+      "name": "曦光",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "清冷",
+        "神性"
+      ],
+      "description": "清朗沉稳带神性疏离感的男声，咬字端正",
+      "sample_text": "长弓已满，晨光初现。无论前路隔着多少迷雾，我的箭，永远只指向最清晰的坐标。",
+      "audio_file": "voices/dyv_020_xiguang.mp3",
+      "duration_sec": 7.28,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_021",
+      "name": "骁戟",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "低沉",
+        "霸气",
+        "反派"
+      ],
+      "description": "低沉雄浑的战神男声，桀骜不驯、力量感爆棚",
+      "sample_text": "哼，就凭你们也敢拦在我的阵前？把最强的对手叫出来吧，别拿这些杂兵浪费我的时间！",
+      "audio_file": "voices/dyv_021_xiaoji.mp3",
+      "duration_sec": 12.24,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_022",
+      "name": "瑾瑜",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "儒雅",
+        "霸气"
+      ],
+      "description": "风度翩翩又暗藏锋芒的儒将男声，磁性从容",
+      "sample_text": "东风将至，江面起雾。不必慌张，把火折备好，等钟声三响，整片夜色都会由我们改写。",
+      "audio_file": "voices/dyv_022_jinyu.mp3",
+      "duration_sec": 11.36,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_023",
+      "name": "炽轮",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "热血",
+        "元气"
+      ],
+      "description": "桀骜不羁、冲劲十足的叛逆少年声线",
+      "sample_text": "凭什么别人画好的线，我就非得照着走？偏不！今天我就要踩着风火，闯出条新路来！",
+      "audio_file": "voices/dyv_023_chilun.mp3",
+      "duration_sec": 6.08,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_024",
+      "name": "机衡",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "低沉",
+        "科幻",
+        "威严"
+      ],
+      "description": "浑厚带机甲理性质感的沉稳男声，克制严谨",
+      "sample_text": "核心能源读数稳定，防御矩阵部署完毕。所有的秩序，都建立在精确无误的计算之上。",
+      "audio_file": "voices/dyv_024_jiheng.mp3",
+      "duration_sec": 10.64,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_025",
+      "name": "独浪",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "叔音",
+        "热血",
+        "霸气"
+      ],
+      "description": "豪放不羁、略带沙哑磁性的硬汉大叔音",
+      "sample_text": "[笑] 哈哈，这点小伤算什么？走，前面酒馆还亮着灯，今晚不聊别的，痛痛快快喝两杯！",
+      "audio_file": "voices/dyv_025_dulang.mp3",
+      "duration_sec": 9.68,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_026",
+      "name": "洛薇",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "御姐",
+        "英气",
+        "清冷"
+      ],
+      "description": "优雅高贵、英姿飒爽的西洋剑士女声，礼貌凌厉",
+      "sample_text": "请收起你的轻视。玫瑰虽美，却从来不缺荆棘。若要比试剑术，我随时奉陪到底。",
+      "audio_file": "voices/dyv_026_luowei.mp3",
+      "duration_sec": 8.48,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_027",
+      "name": "沧澜",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "少女",
+        "温柔",
+        "古风"
+      ],
+      "description": "轻柔空灵、如水般温婉的治愈女声，语速舒缓",
+      "sample_text": "潮水退去的时候，贝壳里还留着海风的声音。累了就停下来歇一会儿吧，我会一直在这里陪你。",
+      "audio_file": "voices/dyv_027_canglan.mp3",
+      "duration_sec": 10.16,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_028",
+      "name": "司幽",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "清冷",
+        "神性"
+      ],
+      "description": "冷淡疏离、充满东方玄幻神性的低清男声",
+      "sample_text": "生死有期，聚散如烟。我只记录归途的灯火，从不过问过客心中的执念。",
+      "audio_file": "voices/dyv_028_siyou.mp3",
+      "duration_sec": 6.24,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_029",
+      "name": "岳川",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "叔音",
+        "威严",
+        "古风"
+      ],
+      "description": "厚重沧桑、胸怀天下的古风长者/君王男声",
+      "sample_text": "治水之道，在于疏导而非强堵。山河虽险，只要人心不散，千秋万代皆可安居乐业。",
+      "audio_file": "voices/dyv_029_yuechuan.mp3",
+      "duration_sec": 10.64,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_030",
+      "name": "丹翁",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "搞笑",
+        "俏皮",
+        "方言"
+      ],
+      "description": "怪诞跳脱、充满喜剧效果的炼丹老顽童声线",
+      "sample_text": "哎哟喂！火候差点烧糊啦！[咳嗽] 别慌别慌，加两勺秘制调料，这炉宝贝保准比上回还灵！",
+      "audio_file": "voices/dyv_030_danweng.mp3",
+      "duration_sec": 11.36,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_031",
+      "name": "羲和",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "御姐",
+        "威严",
+        "神性"
+      ],
+      "description": "高远庄严、俯瞰众生的创世女神声线，空灵大气",
+      "sample_text": "星辰按轨运转，万物皆有初鸣。你们眼中的奇迹，不过是宇宙法则悄然展开的一瞬。",
+      "audio_file": "voices/dyv_031_xihe.mp3",
+      "duration_sec": 11.84,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_032",
+      "name": "苏灵",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "少女",
+        "甜美",
+        "魅惑"
+      ],
+      "description": "甜腻娇俏、软糯带撒娇感的少女声线",
+      "sample_text": "主人今天怎么这么忙呀？[叹气] 忙完这一阵，记得早点回来陪人家说说话嘛，好不好呀？",
+      "audio_file": "voices/dyv_032_suling.mp3",
+      "duration_sec": 9.36,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_033",
+      "name": "渭老",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "老年",
+        "威严",
+        "古风"
+      ],
+      "description": "苍老浑厚、洞悉世事的古风长者声线",
+      "sample_text": "年轻人，莫为眼前一时得失乱了方寸。静坐垂钓，待风起云涌之际，自有破局良机。",
+      "audio_file": "voices/dyv_033_weilao.mp3",
+      "duration_sec": 12.8,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_034",
+      "name": "阿满",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "少女",
+        "元气",
+        "俏皮"
+      ],
+      "description": "慵懒随性又机灵跳脱的生活化少女声线，活人感极强",
+      "sample_text": "[叹气] 哎呀，这活看着麻烦，其实偷个巧三分钟就能搞定！走走走，干完咱买奶茶去！",
+      "audio_file": "voices/dyv_034_aman.mp3",
+      "duration_sec": 10.16,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_035",
+      "name": "露铃",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "少女",
+        "甜美",
+        "外语"
+      ],
+      "description": "清脆纯净带清新灵动感的少女声线",
+      "sample_text": "听见林间的鸟鸣了吗？风带来远方的消息，大自然正在向我们招手呢，一起出发吧！",
+      "audio_file": "voices/dyv_035_luling.mp3",
+      "duration_sec": 7.84,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_036",
+      "name": "素月",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "御姐",
+        "清冷",
+        "温柔"
+      ],
+      "description": "清寒空灵、轻声细语的月光仙子声线，古风诗意",
+      "sample_text": "月色落进庭院，连晚风都轻了许多。若你也睡不着，便一同听听这静谧的夜色吧。",
+      "audio_file": "voices/dyv_036_suyue.mp3",
+      "duration_sec": 8.08,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_037",
+      "name": "玄诏",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "霸气",
+        "威严"
+      ],
+      "description": "傲视天下、金玉质感的帝王青年男声，高贵凌厉",
+      "sample_text": "凡目之所及，皆应归于秩序。区区质疑何足挂齿，历史从来只由敢于开疆拓土者书写。",
+      "audio_file": "voices/dyv_037_xuanzhao.mp3",
+      "duration_sec": 9.52,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_038",
+      "name": "火舞大小姐",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "少女",
+        "元气",
+        "俏皮"
+      ],
+      "description": "骄傲直爽、火力全开的大小姐少女声线",
+      "sample_text": "哼，这种小场面还需要犹豫吗？往后退一步，看本小姐一发全中，干脆利落收工！",
+      "audio_file": "voices/dyv_038_xiangmei.mp3",
+      "duration_sec": 7.84,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_039",
+      "name": "齐天",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "热血",
+        "霸气"
+      ],
+      "description": "桀骜不驯、豪气干云的热血战神少年/青年声线",
+      "sample_text": "[笑] 哈哈，管他什么清规戒律！挡在老子面前的山，一棒劈开便是，痛快！",
+      "audio_file": "voices/dyv_039_qitian.mp3",
+      "duration_sec": 8.96,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_040",
+      "name": "仲谋",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "威严",
+        "古风"
+      ],
+      "description": "沉着睿智、少年老成的青年掌权者声线",
+      "sample_text": "江东水阔，容得下万千帆影。此时退守并非示弱，而是为了蓄力待发，一举定鼎乾坤。",
+      "audio_file": "voices/dyv_040_zhongmou.mp3",
+      "duration_sec": 7.52,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_041",
+      "name": "破浪",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "热血",
+        "温柔"
+      ],
+      "description": "爽朗阳光、意气风发的热血青年男声",
+      "sample_text": "扬帆起航啦！不管前面风浪多大，只要有你在船头指路，咱们肯定能直挂云帆济沧海！",
+      "audio_file": "voices/dyv_041_polang.mp3",
+      "duration_sec": 7.6,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_042",
+      "name": "小翼",
+      "gender": "童声",
+      "tags": [
+        "童声",
+        "元气",
+        "温柔",
+        "俏皮"
+      ],
+      "description": "清亮软萌的少年正太声线，乖巧又有朝气",
+      "sample_text": "嘀嗒嘀嗒，时间刚刚好！大家别掉队呀，我给你们加速，一会儿就能赶上最美的日落！",
+      "audio_file": "voices/dyv_042_xiaoyi.mp3",
+      "duration_sec": 6.96,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_043",
+      "name": "星焰",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "少女",
+        "俏皮",
+        "元气"
+      ],
+      "description": "古灵精怪、活力四射的魔法少女声线",
+      "sample_text": "魔法书第十二页写着，好奇心才是最强的咒语！[笑] 准备好迎接一场绚烂的烟花了吗？",
+      "audio_file": "voices/dyv_043_xingyan.mp3",
+      "duration_sec": 9.2,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_044",
+      "name": "孤刃",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "叔音",
+        "霸气",
+        "冷酷"
+      ],
+      "description": "孤傲洒脱、沧桑有力的剑豪大叔音",
+      "sample_text": "无敌确实有点寂寞啊。[叹气] 既然你拔出了刀，就别留手，让我看看这一剑的斤两。",
+      "audio_file": "voices/dyv_044_guren.mp3",
+      "duration_sec": 7.84,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_045",
+      "name": "桃夭",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "少女",
+        "甜美",
+        "元气"
+      ],
+      "description": "甜美清脆、充满恋爱甜感的元气少女声线",
+      "sample_text": "花瓣飘下来的时候，许个愿就会实现哦！[笑] 希望今天也是甜甜的一天，加油呀！",
+      "audio_file": "voices/dyv_045_taoyao.mp3",
+      "duration_sec": 8.72,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_046",
+      "name": "红线",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "少女",
+        "俏皮",
+        "古风"
+      ],
+      "description": "机敏俏皮、古灵精怪的古风少女声线",
+      "sample_text": "哟，这桩缘分看着挺绕弯儿呀！别着急，把前因后果说给我听，保准给你牵得明明白白。",
+      "audio_file": "voices/dyv_046_hongxian.mp3",
+      "duration_sec": 8.96,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_047",
+      "name": "铸渊",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "低沉",
+        "反派",
+        "古风"
+      ],
+      "description": "偏执阴郁的低沉古风男声，戏剧冲突强烈",
+      "sample_text": "烈火焚身又如何？只要炉火不熄，这柄倾尽执念铸成的剑，便永远不会蒙尘。",
+      "audio_file": "voices/dyv_047_zhuyuan.mp3",
+      "duration_sec": 6.48,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_048",
+      "name": "梦蝶",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "温柔",
+        "古风"
+      ],
+      "description": "慵懒随性、如梦似幻的佛系青年男声，语速轻缓",
+      "sample_text": "[叹气] 刚做了个很长的梦，梦到云朵慢悠悠飘过山谷……醒来一看，其实慢一点也挺好。",
+      "audio_file": "voices/dyv_048_mengdie.mp3",
+      "duration_sec": 12.96,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_049",
+      "name": "镇山",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "老年",
+        "霸气",
+        "热血"
+      ],
+      "description": "嗓门洪亮、中气十足的豪迈老将声线",
+      "sample_text": "哈哈哈！别看我胡子白了，这身筋骨可比你们年轻人还结实！来来来，有难处尽管交给我！",
+      "audio_file": "voices/dyv_049_zhenshan.mp3",
+      "duration_sec": 8.48,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_050",
+      "name": "落子",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "清冷",
+        "儒雅"
+      ],
+      "description": "沉静内敛、清秀克制的古风少年声线",
+      "sample_text": "黑白纵横，不过方寸之间。这一子落得虽轻，却早已定下了整盘棋局的走向。",
+      "audio_file": "voices/dyv_050_luozi.mp3",
+      "duration_sec": 7.44,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_051",
+      "name": "子房",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "儒雅",
+        "清冷"
+      ],
+      "description": "斯文冷静、理智透彻的谋士青年男声",
+      "sample_text": "先别急着下结论，把现有证据按时间线排好，漏洞自然会自己浮出水面。",
+      "audio_file": "voices/dyv_051_zifang.mp3",
+      "duration_sec": 6.08,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_052",
+      "name": "豹雷",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "叔音",
+        "霸气",
+        "搞笑"
+      ],
+      "description": "粗犷豪放、声如洪钟的猛男大叔声线",
+      "sample_text": "俺老张说话向来直来直去！痛快点，行就干，不行就换招，磨磨唧唧的可急死人了！",
+      "audio_file": "voices/dyv_052_baolei.mp3",
+      "duration_sec": 9.2,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_053",
+      "name": "绯刃",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "御姐",
+        "魅惑",
+        "反派"
+      ],
+      "description": "冷艳疯批、危险又迷人的暗黑御姐声线",
+      "sample_text": "[笑] 你以为关上门就安全了吗？越是拼命逃跑的猎物，在月光下越是迷人啊。",
+      "audio_file": "voices/dyv_053_feiren.mp3",
+      "duration_sec": 8.8,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_054",
+      "name": "噬音",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "低沉",
+        "反派",
+        "冷酷"
+      ],
+      "description": "阴狠桀骜、带着挑衅笑意的暗黑魔性男声",
+      "sample_text": "[笑] 嘘，别装得那么大义凛然了。你心里最真实的那点念头，我可是听得一清二楚。",
+      "audio_file": "voices/dyv_054_shiyin.mp3",
+      "duration_sec": 11.04,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_055",
+      "name": "沙飒",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "御姐",
+        "英气",
+        "俏皮"
+      ],
+      "description": "飒爽泼辣、不拘小节的江湖大姐大声线",
+      "sample_text": "系好安全带啊各位！这片戈壁滩我闭着眼都能飙过去，抓稳了，咱们全速出发！",
+      "audio_file": "voices/dyv_055_shasa.mp3",
+      "duration_sec": 9.44,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_056",
+      "name": "毒医",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "低沉",
+        "冷酷",
+        "反派"
+      ],
+      "description": "冷静诡异、略带沙哑病娇感的怪医男声",
+      "sample_text": "良药与剧毒，往往只差毫厘剂量。别乱动，让我仔细看看你这罕见的症状。",
+      "audio_file": "voices/dyv_056_duyi.mp3",
+      "duration_sec": 13.28,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_057",
+      "name": "沧龙",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "清冷",
+        "古风"
+      ],
+      "description": "清冽孤傲带少年锐气的玄幻少年声线",
+      "sample_text": "云海翻涌，长剑轻鸣。既然避无可避，便让我亲手了结这段尘封多年的旧账吧。",
+      "audio_file": "voices/dyv_057_canglong.mp3",
+      "duration_sec": 6.4,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_058",
+      "name": "星卜",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "儒雅",
+        "魅惑"
+      ],
+      "description": "温文尔雅却暗藏锋芒的磁性青年男声",
+      "sample_text": "卦象显示，今日宜逢故人，忌生贪念。[笑] 至于结局如何，全看你愿意付出什么筹码。",
+      "audio_file": "voices/dyv_058_xingbu.mp3",
+      "duration_sec": 12.64,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_059",
+      "name": "玉公子",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "俏皮",
+        "魅惑"
+      ],
+      "description": "慵懒风流、玩世不恭的贵公子青年男声",
+      "sample_text": "[笑] 忙了一整天，怎么还皱着眉头呀？把正事放放，陪我上屋顶吹吹晚风，喝杯冰酿呗。",
+      "audio_file": "voices/dyv_059_yugongzi.mp3",
+      "duration_sec": 9.36,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_060",
+      "name": "星辰仔",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "元气",
+        "搞笑"
+      ],
+      "description": "话痨中二、自恋又热血的阳光少年声线",
+      "sample_text": "闪开闪开！全场最耀眼的主角登场啦！[笑] 怎么样，刚那招是不是帅得你都说不出话了？",
+      "audio_file": "voices/dyv_060_xingchenzai.mp3",
+      "duration_sec": 7.36,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_061",
+      "name": "孟德",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "叔音",
+        "霸气",
+        "反派"
+      ],
+      "description": "枭雄气概、低沉有城府的霸气大叔音",
+      "sample_text": "天下英雄虽众，能成大事者寥寥。若肯随我共谋大业，这万里江山，自当与君共享！",
+      "audio_file": "voices/dyv_061_mengde.mp3",
+      "duration_sec": 12.24,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_062",
+      "name": "汐音",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "少女",
+        "甜美",
+        "温柔"
+      ],
+      "description": "清澈空灵、像海风般甜美灵动的少女声线",
+      "sample_text": "海浪亮晶晶的，你听见歌声了吗？[笑] 我把最喜欢的贝壳藏在岸边，下次一起去看好不好？",
+      "audio_file": "voices/dyv_062_xiyin.mp3",
+      "duration_sec": 10.4,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_063",
+      "name": "衡光",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "霸气",
+        "冷酷"
+      ],
+      "description": "兼具圣洁与深沉张力的霸气青年男声",
+      "sample_text": "光明也好，暗夜也罢，我手中的剑从未动摇。守住身后的灯火，便是我唯一的信念。",
+      "audio_file": "voices/dyv_063_hengguang.mp3",
+      "duration_sec": 8.0,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_064",
+      "name": "阿探",
+      "gender": "童声",
+      "tags": [
+        "童声",
+        "元气",
+        "俏皮",
+        "搞笑"
+      ],
+      "description": "机灵乖巧、语速轻快的小探员少年声线",
+      "sample_text": "报告长官！刚刚耳朵一动，我又听到一条重要情报！这就跑去现场核实，马上回来汇报！",
+      "audio_file": "voices/dyv_064_atan.mp3",
+      "duration_sec": 8.72,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_065",
+      "name": "青莲",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "古风",
+        "魅惑"
+      ],
+      "description": "潇洒不羁、风流倜傥的顶流苏感剑仙男声",
+      "sample_text": "[笑] 银鞍照白马，飒沓如流星。美酒配好诗，今宵月色正好，不如与我痛快醉上一场！",
+      "audio_file": "voices/dyv_065_qinglian.mp3",
+      "duration_sec": 9.6,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_066",
+      "name": "天目",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "威严",
+        "冷酷"
+      ],
+      "description": "刚正冷峻、不怒自威的战神青年男声",
+      "sample_text": "表象总能骗过眼睛，却骗不过明辨是非的心。收起侥幸，如实交代吧。",
+      "audio_file": "voices/dyv_066_tianmu.mp3",
+      "duration_sec": 7.76,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_067",
+      "name": "霓裳",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "御姐",
+        "温柔",
+        "古风"
+      ],
+      "description": "雍容华贵、婉转优雅的盛唐仕女声线",
+      "sample_text": "一曲琵琶诉尽春秋，灯火阑珊处，愿这缕清音能抚平你眉间所有的倦意。",
+      "audio_file": "voices/dyv_067_nishang.mp3",
+      "duration_sec": 10.72,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_068",
+      "name": "萤火",
+      "gender": "童声",
+      "tags": [
+        "童声",
+        "温柔",
+        "元气",
+        "治愈"
+      ],
+      "description": "纯真温暖、充满好奇心的治愈少年声线",
+      "sample_text": "哇，草丛里飞出好多小萤火虫！别害怕黑夜呀，一点点微光聚在一起，也能照亮整条小路！",
+      "audio_file": "voices/dyv_068_yinghuo.mp3",
+      "duration_sec": 9.68,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_069",
+      "name": "团团",
+      "gender": "萌宠/特殊",
+      "tags": [
+        "童声",
+        "俏皮",
+        "搞笑",
+        "萌宠"
+      ],
+      "description": "软萌天真、俏皮可爱的奇幻萌宠声线",
+      "sample_text": "呜哇，好香的噩梦泡泡呀！[笑] 团团一口全吃掉，今晚你就能安心睡个甜甜的好觉啦！",
+      "audio_file": "voices/dyv_069_tuantuan.mp3",
+      "duration_sec": 10.4,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_070",
+      "name": "秋枫",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "清冷",
+        "外语"
+      ],
+      "description": "低沉内敛带忧郁气质的剑客青年男声",
+      "sample_text": "[咳嗽] 秋风起了，红叶落得真快啊……只要手中这把刀还在，我便必须走到约定之地。",
+      "audio_file": "voices/dyv_070_qiufeng.mp3",
+      "duration_sec": 7.52,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_071",
+      "name": "明凰",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "御姐",
+        "霸气",
+        "威严"
+      ],
+      "description": "君临天下、极度霸气的女帝御姐声线",
+      "sample_text": "抬起头来。这万里河山与朝堂风云，皆在本宫掌心之中，顺者昌，逆者自求多福！",
+      "audio_file": "voices/dyv_071_minghuang.mp3",
+      "duration_sec": 11.76,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_072",
+      "name": "小爆",
+      "gender": "童声",
+      "tags": [
+        "童声",
+        "俏皮",
+        "元气",
+        "搞笑"
+      ],
+      "description": "调皮捣蛋、古灵精怪的机灵少年声线",
+      "sample_text": "嘻嘻，猜猜我手里这颗小圆球什么时候响？三、二、一，[笑] 逗你玩的啦，看把你吓的！",
+      "audio_file": "voices/dyv_072_xiaobao.mp3",
+      "duration_sec": 9.12,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_073",
+      "name": "琉璃月",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "御姐",
+        "清冷",
+        "魅惑"
+      ],
+      "description": "高冷执念、空灵又带神秘美感的御姐声线",
+      "sample_text": "镜花水月皆是虚妄，唯有永恒不变的光辉值得追随。既然来了，便留在这片幻境里吧。",
+      "audio_file": "voices/dyv_073_liuliyue.mp3",
+      "duration_sec": 10.88,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_074",
+      "name": "时溯",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "儒雅",
+        "温柔"
+      ],
+      "description": "优雅从容、带绅士贵族气质的磁性青年男声",
+      "sample_text": "别担心，哪怕刚刚走错了一步，我们依然有时间重新校准方向。交给我，一切都会顺利的。",
+      "audio_file": "voices/dyv_074_shisu.mp3",
+      "duration_sec": 8.4,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_075",
+      "name": "沧刃",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "低沉",
+        "冷酷",
+        "青年"
+      ],
+      "description": "极度克制、低沉沙哑的孤狼刺客青年男声",
+      "sample_text": "下雨了。任务目标已确认，别靠太近，[叹气] 跟在我身后，别丢了。",
+      "audio_file": "voices/dyv_075_cangren.mp3",
+      "duration_sec": 7.2,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_076",
+      "name": "蛮牛",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "叔音",
+        "霸气",
+        "搞笑"
+      ],
+      "description": "粗犷浑厚、带狂放笑声的巨兽硬汉男声",
+      "sample_text": "[笑] 哈哈哈！谁敢在老牛的地盘撒野？抓稳了，今天非得让你们见识见识什么叫铁壁冲撞！",
+      "audio_file": "voices/dyv_076_manniu.mp3",
+      "duration_sec": 8.48,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_077",
+      "name": "赤铁",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "热血",
+        "霸气"
+      ],
+      "description": "嘶哑燃血、永不服输的硬派斗士男声",
+      "sample_text": "跌倒一百次，我就站起来一百零一次！看轻我的人尽管放马过来，拳头会替我回答！",
+      "audio_file": "voices/dyv_077_chitie.mp3",
+      "duration_sec": 8.56,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_078",
+      "name": "明断",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "威严",
+        "儒雅"
+      ],
+      "description": "正气凛然、逻辑缜密的神探男声，吐字极清",
+      "sample_text": "疑点有三，且环环相扣。真相从来不怕推敲，现在，请把你隐瞒的那部分细节如实道来。",
+      "audio_file": "voices/dyv_078_mingduan.mp3",
+      "duration_sec": 9.04,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_079",
+      "name": "福猪",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "搞笑",
+        "叔音",
+        "俏皮"
+      ],
+      "description": "憨厚贪吃、幽默逗趣的喜剧大叔声线",
+      "sample_text": "哎哟，忙了一上午肚子都咕咕叫啦！[笑] 干活哪有干饭重要，先整两碗热面再接着聊！",
+      "audio_file": "voices/dyv_079_fuzhu.mp3",
+      "duration_sec": 12.16,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_080",
+      "name": "霜雪",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "御姐",
+        "清冷",
+        "温柔"
+      ],
+      "description": "清雅如雪、冷而不硬的古典美人声线",
+      "sample_text": "初雪落满梅枝的时候，天地便安静了下来。披上外衣吧，寒风虽冷，心若暖着便不怕。",
+      "audio_file": "voices/dyv_080_shuangxue.mp3",
+      "duration_sec": 9.12,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_081",
+      "name": "灵鹿",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "少女",
+        "甜美",
+        "俏皮"
+      ],
+      "description": "软糯呆萌、带小鹿灵动感的少女声线",
+      "sample_text": "呀，我不是故意迷路的嘛！[笑] 森林里的路长得都差不多，你牵着我走，我就不乱跑啦！",
+      "audio_file": "voices/dyv_081_linglu.mp3",
+      "duration_sec": 9.12,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_082",
+      "name": "洛水",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "御姐",
+        "温柔",
+        "古风"
+      ],
+      "description": "温婉哀怨、楚楚动人的古典美人声线",
+      "sample_text": "[叹气] 流水无情，落花有意。若当年那场雨能下得再久些，是不是故事就会不一样呢？",
+      "audio_file": "voices/dyv_082_luoshui.mp3",
+      "duration_sec": 11.68,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_083",
+      "name": "玄甲",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "低沉",
+        "冷酷",
+        "反派"
+      ],
+      "description": "沙哑沉重、带金属压迫感的暗黑战将男声",
+      "sample_text": "我不需要名字，只需要指令。只要还站着，就不会有任何人能越过我身后的界线。",
+      "audio_file": "voices/dyv_083_xuanjia.mp3",
+      "duration_sec": 12.64,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_084",
+      "name": "温澜",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "温柔",
+        "暖男"
+      ],
+      "description": "温和体贴、清润有安全感的兄长青年男声",
+      "sample_text": "晚饭已经在锅里温着了，回来洗手就能吃。[笑] 外头风大，以后出门记得多带件外套。",
+      "audio_file": "voices/dyv_084_wenlan.mp3",
+      "duration_sec": 7.6,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_085",
+      "name": "野风",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "俏皮",
+        "热血"
+      ],
+      "description": "张扬跳脱、带点小疯狂的少年声线",
+      "sample_text": "[笑] 嘿嘿，被我盯上了还想跑？这场追逐游戏才刚刚热身呢，快点拿出你的真本事呀！",
+      "audio_file": "voices/dyv_085_yefeng.mp3",
+      "duration_sec": 6.96,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_086",
+      "name": "鸿蒙",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "低沉",
+        "霸气",
+        "神性"
+      ],
+      "description": "如洪荒巨雷般浑厚震撼的创世战神男声",
+      "sample_text": "混沌初开，天地自明！一切束缚终将被重斧劈碎，唯有无畏者，方配立于新世界之巅！",
+      "audio_file": "voices/dyv_086_hongmeng.mp3",
+      "duration_sec": 16.08,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_087",
+      "name": "大金",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "叔音",
+        "搞笑",
+        "热血"
+      ],
+      "description": "大嗓门、臭美又豪爽的喜剧猛男大叔音",
+      "sample_text": "[笑] 哇哈哈！进攻是最好的防守，帅气是最强的铠甲！伙计们，跟着本大爷冲就完事啦！",
+      "audio_file": "voices/dyv_087_dajin.mp3",
+      "duration_sec": 9.52,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_088",
+      "name": "妙手",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "俏皮",
+        "古风"
+      ],
+      "description": "机敏狡黠、笑意盈盈的古风江湖奇侠少年声线",
+      "sample_text": "客官别找啦，您那枚玉佩刚掉地上，我顺手替您接着呢。[笑] 江湖路远，留个心眼儿呗！",
+      "audio_file": "voices/dyv_088_miaoshou.mp3",
+      "duration_sec": 14.0,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_089",
+      "name": "霜爵",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "御姐",
+        "霸气",
+        "反派"
+      ],
+      "description": "冷酷傲慢、掌控一切的西幻女城主御姐声线",
+      "sample_text": "天真的理想从来换不来权力。想要站到高处，先学会把情绪锁进冰冷的铁盒子里。",
+      "audio_file": "voices/dyv_089_shuangjue.mp3",
+      "duration_sec": 8.8,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_090",
+      "name": "戒尺翁",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "老年",
+        "搞笑",
+        "古风"
+      ],
+      "description": "中气十足、严厉又带老顽童幽默感的师父声线",
+      "sample_text": "站直了！[清嗓子] 功夫不是靠嘴皮子练出来的，今天扎马步少一刻钟，晚饭可没肉吃啊！",
+      "audio_file": "voices/dyv_090_jiechiweng.mp3",
+      "duration_sec": 8.48,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_091",
+      "name": "森铃",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "少女",
+        "甜美",
+        "元气"
+      ],
+      "description": "空灵轻盈、充满童话灵气的精灵少女声线",
+      "sample_text": "阳光穿过树叶跳起舞来啦！[笑] 别总是低头看脚下，抬起头，森林里到处都是发光的小秘密。",
+      "audio_file": "voices/dyv_091_senling.mp3",
+      "duration_sec": 8.96,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_092",
+      "name": "绯凰",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "御姐",
+        "魅惑",
+        "霸气"
+      ],
+      "description": "慵懒妩媚、极富成熟诱惑力的暗夜女王声线",
+      "sample_text": "[笑] 青春与权力，本宫从来都要牢牢握在手心。怎么，这才刚开场，你就已经心跳加速了？",
+      "audio_file": "voices/dyv_092_feihuang.mp3",
+      "duration_sec": 13.04,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_093",
+      "name": "凛霜",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "御姐",
+        "英气",
+        "霸气"
+      ],
+      "description": "飒爽凌厉、巾帼不让须眉的女将军声线",
+      "sample_text": "谁说女子只能守在后方？长刀在手，边关风雪我照样扛得住！全军听令，随我破阵！",
+      "audio_file": "voices/dyv_093_linshuang.mp3",
+      "duration_sec": 10.4,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_094",
+      "name": "苍狼",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "叔音",
+        "霸气",
+        "冷酷"
+      ],
+      "description": "苍茫粗犷、野性沉稳的草原硬汉男声",
+      "sample_text": "风沙吹过荒原，唯有头狼记得归途。收起无用的寒暄，带好弓箭，天黑前必须翻过那道岭。",
+      "audio_file": "voices/dyv_094_canglang.mp3",
+      "duration_sec": 11.44,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_095",
+      "name": "厚山",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "叔音",
+        "温柔",
+        "霸气"
+      ],
+      "description": "宽厚沧桑、豪迈又重情义的大叔声线",
+      "sample_text": "大风起兮，守城容易守心难。[笑] 不过有这帮老伙计在身边，再苦的日子也嚼得出甜味来。",
+      "audio_file": "voices/dyv_095_houshan.mp3",
+      "duration_sec": 9.44,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_096",
+      "name": "烈焰哥",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "热血",
+        "霸气"
+      ],
+      "description": "自信张扬、带街头英雄范儿的爽朗青年男声",
+      "sample_text": "港口出事了？放心交给我吧！[笑] 只要信号弹一升空，不管多大的麻烦都能轰个痛快！",
+      "audio_file": "voices/dyv_096_lieyange.mp3",
+      "duration_sec": 8.32,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_097",
+      "name": "铁策",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "叔音",
+        "威严",
+        "霸气"
+      ],
+      "description": "沉着铁血、纪律严明的统帅大将声线",
+      "sample_text": "阵列如林，号令如山！战场上容不得半点松懈，所有人各就各位，听我口令稳步推进！",
+      "audio_file": "voices/dyv_097_tiece.mp3",
+      "duration_sec": 10.08,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_098",
+      "name": "小炮",
+      "gender": "童声",
+      "tags": [
+        "童声",
+        "热血",
+        "俏皮",
+        "元气"
+      ],
+      "description": "暴躁中二、嘴硬心软的叛逆少年声线",
+      "sample_text": "老头子整天就知道念叨规矩，烦死了！看好了，不用那套老古董，我照样能打出满分！",
+      "audio_file": "voices/dyv_098_xiaopao.mp3",
+      "duration_sec": 7.84,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_099",
+      "name": "奶糖",
+      "gender": "童声",
+      "tags": [
+        "童声",
+        "甜美",
+        "俏皮",
+        "萌宠"
+      ],
+      "description": "奶声奶气、天真烂漫的小萝莉童声",
+      "sample_text": "嘻嘻，大家不要受伤哦！奶糖给你弹一首开心的曲子，听完就不疼啦，要乖乖的哟！",
+      "audio_file": "voices/dyv_099_naitang.mp3",
+      "duration_sec": 10.0,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_100",
+      "name": "青鸢",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "御姐",
+        "清冷",
+        "英气"
+      ],
+      "description": "清越冷艳、自然灵动又带坚韧感的御姐声线",
+      "sample_text": "听见风吹过树梢的声音了吗？大自然比任何人都诚实，顺应它的呼吸，便能百步穿杨。",
+      "audio_file": "voices/dyv_100_qingyuan.mp3",
+      "duration_sec": 8.4,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_101",
+      "name": "玄煞",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "御姐",
+        "霸气",
+        "古风"
+      ],
+      "description": "冷厉张扬、带荒古战意与神秘压迫感的御姐声线",
+      "sample_text": "沉睡千年的战鼓再次擂响。懦夫退避，敢直视烈火者，方有资格听我名号！",
+      "audio_file": "voices/dyv_101_xuansha.mp3",
+      "duration_sec": 9.12,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_102",
+      "name": "虎仔",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "热血",
+        "方言"
+      ],
+      "description": "接地气、朝气蓬勃的功夫青年男声",
+      "sample_text": "靓仔，别光看热闹啦！热身完毕，这趟活干完我请大伙喝早茶，咱们痛痛快快上！",
+      "audio_file": "voices/dyv_102_huzai.mp3",
+      "duration_sec": 7.52,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_103",
+      "name": "浣溪",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "少女",
+        "元气",
+        "俏皮"
+      ],
+      "description": "清甜灵动、元气又机灵的邻家少女声线，活人感极佳",
+      "sample_text": "哎呀，这件宝贝亮闪闪的，眼光真不错！[笑] 不过想要找到最珍贵的东西，还得用心看才行哦。",
+      "audio_file": "voices/dyv_103_huanxi.mp3",
+      "duration_sec": 9.76,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_104",
+      "name": "明羽",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "儒雅",
+        "清冷"
+      ],
+      "description": "清朗从容、运筹帷幄的高智商男神声线",
+      "sample_text": "一切都在计算之中。变量虽多，但只要抓住最核心的那条因果链，结局早已注定。",
+      "audio_file": "voices/dyv_104_mingyu.mp3",
+      "duration_sec": 6.4,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_105",
+      "name": "霓羽",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "御姐",
+        "魅惑",
+        "温柔"
+      ],
+      "description": "娇柔婉转、千娇百媚的绝色古风女声",
+      "sample_text": "月色如纱，花影轻摇。[笑] 公子看得如此入神，不知是醉在今夜的酒里，还是醉在这支舞里？",
+      "audio_file": "voices/dyv_105_niyu.mp3",
+      "duration_sec": 12.08,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_106",
+      "name": "银枪",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "热血",
+        "威严"
+      ],
+      "description": "清朗坚毅、一身是胆的正统英雄青年男声",
+      "sample_text": "长枪所指，所向披靡！无论敌阵多深，我必单骑破围，绝不负今日托付！",
+      "audio_file": "voices/dyv_106_yinqiang.mp3",
+      "duration_sec": 8.88,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_107",
+      "name": "清和",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "温柔",
+        "古风"
+      ],
+      "description": "温润如玉、不疾不徐的道系青年男声，舒适耐听",
+      "sample_text": "呼气，放轻松。世间万事都讲究个阴阳平衡，太紧绷了反而容易出错，顺势而为就好。",
+      "audio_file": "voices/dyv_107_qinghe.mp3",
+      "duration_sec": 14.72,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_108",
+      "name": "禅拳",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "叔音",
+        "威严",
+        "热血"
+      ],
+      "description": "浑厚刚猛、兼具禅意与拳风力量的硬派男声",
+      "sample_text": "心若不动，风又奈何？唯有直面内心迷障，方能一拳破开虚妄，见得本心。",
+      "audio_file": "voices/dyv_108_chanquan.mp3",
+      "duration_sec": 7.12,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_109",
+      "name": "净明",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "温柔",
+        "古风"
+      ],
+      "description": "慈悲清朗、平和坚定的青年行者声线",
+      "sample_text": "路途虽远，步履不停终能抵达。愿这份善意化作一盏心灯，陪你走过所有风雨夜色。",
+      "audio_file": "voices/dyv_109_jingming.mp3",
+      "duration_sec": 10.72,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_110",
+      "name": "铁娘子",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "御姐",
+        "霸气",
+        "搞笑"
+      ],
+      "description": "豪放爽朗、嗓门敞亮的女汉子大姐头声线",
+      "sample_text": "[笑] 哈哈哈，别跟我玩虚的！有话直说，有账明算，姐这把大锤可专治各种不服！",
+      "audio_file": "voices/dyv_110_tieniangzi.mp3",
+      "duration_sec": 7.2,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_111",
+      "name": "幽判",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "低沉",
+        "反派",
+        "神性"
+      ],
+      "description": "低沉浑厚带幽冥回响的判官男声，神秘威严",
+      "sample_text": "善恶有报，昼夜有序。城门已闭，闲杂人等速速退散，莫要惊扰了此间安宁。",
+      "audio_file": "voices/dyv_111_youpan.mp3",
+      "duration_sec": 14.32,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_112",
+      "name": "苍铠",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "低沉",
+        "冷酷",
+        "霸气"
+      ],
+      "description": "低沉磁性、外冷内热的战神男神声线",
+      "sample_text": "以绝望挥剑，筑逝者为铠。不必多言，只要我还站在这里，便无人能伤你分毫。",
+      "audio_file": "voices/dyv_112_cangkai.mp3",
+      "duration_sec": 8.64,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_113",
+      "name": "碎镜",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "御姐",
+        "清冷",
+        "冷酷"
+      ],
+      "description": "极度冷静锋利、无多余情绪的酷飒御姐声线",
+      "sample_text": "多余的犹豫只会拖慢速度。看清镜中的倒影，打破它，你才能超越昨天的自己。",
+      "audio_file": "voices/dyv_113_suijing.mp3",
+      "duration_sec": 5.92,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_114",
+      "name": "山朵",
+      "gender": "童声",
+      "tags": [
+        "童声",
+        "俏皮",
+        "方言",
+        "元气"
+      ],
+      "description": "天真野趣、带西南俏皮口音的山野小姑娘童声",
+      "sample_text": "喂！不许乱摘山里的果子哟！[笑] 要是乖乖跟我交朋友，我分你最甜的那一颗嘛！",
+      "audio_file": "voices/dyv_114_shanduo.mp3",
+      "duration_sec": 8.64,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_115",
+      "name": "暗影",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "御姐",
+        "冷酷",
+        "魅惑"
+      ],
+      "description": "冷艳锐利、略带危险气息的女刺客声线",
+      "sample_text": "黑夜是最好的掩护。当你察觉到寒光的那一秒，这场交易，其实就已经结束了。",
+      "audio_file": "voices/dyv_115_anying.mp3",
+      "duration_sec": 6.16,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_116",
+      "name": "圣盾",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "御姐",
+        "威严",
+        "英气"
+      ],
+      "description": "庄严神圣、充满信仰力量的女神御姐声线",
+      "sample_text": "正视你的恐惧！举起手中的盾牌，真正的勇气，是在看清真相之后依然选择前行！",
+      "audio_file": "voices/dyv_116_shengdun.mp3",
+      "duration_sec": 8.24,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_117",
+      "name": "月弦",
+      "gender": "女声",
+      "tags": [
+        "女声",
+        "御姐",
+        "清冷",
+        "英气"
+      ],
+      "description": "清冷优雅、带月光宿命感的剑客御姐声线",
+      "sample_text": "月光映在剑锋上，照出过往的印记。今夜之后，所有悬而未决的答案都会彻底揭晓。",
+      "audio_file": "voices/dyv_117_yuexian.mp3",
+      "duration_sec": 8.88,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_118",
+      "name": "逐风",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "霸气",
+        "俏皮"
+      ],
+      "description": "轻狂骄傲、张扬不羁的少年将军男声",
+      "sample_text": "[笑] 必将百倍奉还！记住今天的教训吧，速度跟不上我的节奏，可别怪我不留情面。",
+      "audio_file": "voices/dyv_118_zhufeng.mp3",
+      "duration_sec": 6.48,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_119",
+      "name": "霸山",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "叔音",
+        "霸气",
+        "威严"
+      ],
+      "description": "力拔山兮、豪情万丈的史诗霸王男声",
+      "sample_text": "天不容我，我便逆天而行！千军万马又如何，今日且看我一戟定江山！",
+      "audio_file": "voices/dyv_119_bashan.mp3",
+      "duration_sec": 11.92,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_120",
+      "name": "远航",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "俏皮",
+        "外语"
+      ],
+      "description": "浪漫不羁、略带西洋风情与洒脱笑意的冒险家青年男声",
+      "sample_text": "[笑] 世界那么大，怎么能总待在同一个港口？带上地图和好心情，下一站见分晓！",
+      "audio_file": "voices/dyv_120_yuanhang.mp3",
+      "duration_sec": 8.48,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_121",
+      "name": "疾雷",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "冷酷",
+        "英气"
+      ],
+      "description": "冷峻迅捷、锐气逼人的孤傲青年将军声线",
+      "sample_text": "我的枪，只追随疾风的速度。退后，别让多余的脚步打乱了我的节奏。",
+      "audio_file": "voices/dyv_121_jilei.mp3",
+      "duration_sec": 5.76,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_122",
+      "name": "狂弦",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "青年",
+        "热血",
+        "俏皮"
+      ],
+      "description": "放浪形骸、带摇滚不羁感的叛逆乐手青年男声",
+      "sample_text": "灯光打起来，节奏别停！[笑] 今晚把烦恼全甩到脑后，跟着我的琴弦一起躁动全场吧！",
+      "audio_file": "voices/dyv_122_kuangxian.mp3",
+      "duration_sec": 11.52,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_123",
+      "name": "玄隐",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "老年",
+        "古风",
+        "神性"
+      ],
+      "description": "神秘空灵、轻缓通透的隐世智者声线",
+      "sample_text": "万物皆有灵韵，只是世人行色匆匆，鲜少停下倾听。来吧，且随老夫看一看云外之境。",
+      "audio_file": "voices/dyv_123_xuanyin.mp3",
+      "duration_sec": 10.72,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_124",
+      "name": "小七",
+      "gender": "童声",
+      "tags": [
+        "童声",
+        "搞笑",
+        "俏皮",
+        "科幻"
+      ],
+      "description": "欠揍又可爱的机灵小机器人童声，辨识度拉满",
+      "sample_text": "警告警告！检测到前方智商余额不足！[笑] 哈哈开个玩笑啦，小七这就启动超级加速模式！",
+      "audio_file": "voices/dyv_124_xiaoqi.mp3",
+      "duration_sec": 9.36,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_125",
+      "name": "匠师",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "叔音",
+        "科幻",
+        "儒雅"
+      ],
+      "description": "沉稳专注、带极客匠人气质的成熟工程师男声",
+      "sample_text": "哪怕零点一毫米的误差，也足以让整台精密机械失效。再校准一次，精益求精才是正道。",
+      "audio_file": "voices/dyv_125_jiangshi.mp3",
+      "duration_sec": 7.36,
+      "sample_rate": 24000,
+      "format": "mp3"
+    },
+    {
+      "id": "dyv_126",
+      "name": "老炮",
+      "gender": "男声",
+      "tags": [
+        "男声",
+        "老年",
+        "霸气",
+        "热血"
+      ],
+      "description": "老当益壮、苍劲有力的硬核老将男声",
+      "sample_text": "嘿，别小看老头子的眼力！只要架起炮台，百步之内，稳稳当当绝不走空！",
+      "audio_file": "voices/dyv_126_laopao.mp3",
+      "duration_sec": 9.36,
+      "sample_rate": 24000,
+      "format": "mp3"
+    }
+  ]
+}
